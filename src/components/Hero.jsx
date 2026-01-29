@@ -49,7 +49,7 @@ export default function Hero() {
         >
           <div className="hero-image-wrapper glass">
             <img
-              src="public/assets/images/ojopicture.jpg"
+              src="/assets/images/ojopicture.jpg"
               alt="Ojo Azeez Olawale"
               className="hero-img"
             />
