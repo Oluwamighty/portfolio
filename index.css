@@ -1,0 +1,37 @@
+:root {
+  --bg: #0f172a;
+  --bg-light: #020617;
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+  --primary: #38bdf8;
+  --card: #020617;
+  --radius: 12px;
+  --max-width: 1100px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  position: sticky;
+  top: 0;
+  background: rgba(2, 23, 117, 0.9);
+  backdrop-filter: blur(10px);
+  z-index: 100;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+.navbar a {
+  margin-left: 1.5rem;
+  color: var(--text);
+  transition: 0.2s ease;
+}
+
+.navbar a:hover {
+  color: var(--primary);
+}
